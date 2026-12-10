@@ -4,7 +4,7 @@
 @rem the default device is made default again. The only sound is tests\fixtures\silence.wav.
 @setlocal
 @set "NK=%NKCMD%"
-@if not defined NK set "NK=%~dp0..\..\..\nkcmd-cli-in-batchfile\main\nkcmd.cmd"
+@if not defined NK set "NK=%~dp0..\..\..\nkcmd-cli-in-batchfile-for-sysadmin\main\nkcmd.cmd"
 @set "T=%TEMP%\audio-test-%RANDOM%%RANDOM%"
 @set "F=%~dp0fixtures"
 @mkdir "%T%\lad"

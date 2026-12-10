@@ -1,7 +1,7 @@
 # Tests and builds the package on every push to main. When the version in README.md has no release yet,
 # creates release v<version> with audio.nkpkg and SHA256SUMS and tells the nkcmd index to rebuild.
 # The repository needs the topic "nkcmd-package". The secret NKCMD_DISPATCH_TOKEN (a token allowed to
-# create repository_dispatch events in nkcmd-cli-in-batchfile) is optional: without it the index
+# create repository_dispatch events in nkcmd-cli-in-batchfile-for-sysadmin) is optional: without it the index
 # picks the release up on its 15-minute schedule.
 name: release
 
@@ -20,7 +20,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/checkout@v4
         with:
-          repository: slnknrr-dev/nkcmd-cli-in-batchfile
+          repository: slnknrr-dev/nkcmd-cli-in-batchfile-for-sysadmin
           path: .nkcmd
 
       - name: Test and build
@@ -53,5 +53,5 @@ jobs:
           if [ -z "$TOKEN" ]; then echo "no NKCMD_DISPATCH_TOKEN: the index picks the release up on its schedule"; exit 0; fi
           curl -fsS --retry 3 -X POST \
             -H "Authorization: Bearer $TOKEN" -H "Accept: application/vnd.github+json" \
-            https://api.github.com/repos/slnknrr-dev/nkcmd-cli-in-batchfile/dispatches \
+            https://api.github.com/repos/slnknrr-dev/nkcmd-cli-in-batchfile-for-sysadmin/dispatches \
             -d '{"event_type":"nkcmd-package"}'

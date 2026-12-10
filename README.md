@@ -9,7 +9,7 @@
 | builds | ps |
 | abi | 1 |
 
-Lists the playback and recording devices, reads and sets the volume, mutes and unmutes, makes a device the default one, changes the volume of a single app and plays a `.wav` file. A package for [nkcmd](https://github.com/slnknrr-dev/nkcmd-cli-in-batchfile), the command set for Windows in one batch file: it does nothing on its own, run it through `nkcmd`. Builds: PowerShell.
+Lists the playback and recording devices, reads and sets the volume, mutes and unmutes, makes a device the default one, changes the volume of a single app and plays a `.wav` file. A package for [nkcmd](https://github.com/slnknrr-dev/nkcmd-cli-in-batchfile-for-sysadmin), the command set for Windows in one batch file: it does nothing on its own, run it through `nkcmd`. Builds: PowerShell.
 
 ## Install
 

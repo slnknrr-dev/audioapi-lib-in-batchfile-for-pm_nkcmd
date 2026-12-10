@@ -2,7 +2,7 @@
 @rem NKCMD = path to nkcmd.cmd; default: the nkcmd repository next to this one.
 @setlocal
 @set "NK=%NKCMD%"
-@if not defined NK set "NK=%~dp0..\..\nkcmd-cli-in-batchfile\main\nkcmd.cmd"
+@if not defined NK set "NK=%~dp0..\..\nkcmd-cli-in-batchfile-for-sysadmin\main\nkcmd.cmd"
 @if not exist "%NK%" (@echo build: nkcmd.cmd not found, set NKCMD>&2&@endlocal&@exit /b 1)
 @set "VER="&@set "NAME="
 @for /f "tokens=2 delims=| " %%V in ('@"%WinDir%\System32\findstr.exe" /b /c:"| version |" "%~dp0README.md"') do @set "VER=%%V"
