@@ -1,0 +1,7 @@
+# Batch files must keep CRLF: with LF, cmd cannot find labels. Raw downloads serve the blob as is.
+*.cmd -text
+*.bat -text
+*.nkpkg -text
+*.ps1 -text
+*.js -text
+*.wav binary
